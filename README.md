@@ -80,10 +80,18 @@ Maintaining a hands-on learning repository for Linux, Bash scripting, Terraform,
 
 ## 📊 GitHub Stats
 
-![Takuya's GitHub Stats](https://github-readme-stats.vercel.app/api?username=jaysangil&show_icons=true&theme=tokyonight)
+<div align="center">
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=jaysangil&layout=compact&theme=tokyonight)
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=jaysangil&show_icons=true&theme=tokyonight&hide_border=true&cache_seconds=1800" alt="Takuya's GitHub Stats" />
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jaysangil&layout=compact&theme=tokyonight&hide_border=true&cache_seconds=1800" alt="Top Languages" />
+
+<br/><br/>
+
+<img src="https://streak-stats.demolab.com?user=jaysangil&theme=github-dark-blue&hide_border=true" alt="GitHub Streak" />
+
+</div>
 
 ---
 
-> “Let's build!”
+> “One integration at a time.”
