@@ -65,8 +65,8 @@ Building monitoring workflows around Genesys Cloud events, notifications, and AP
 ### 2. Genesys Cloud Provisioning with Terraform
 Creating Terraform-based provisioning scripts for Genesys Cloud CX resources to practice **CX as Code**, improve repeatability, and build a reusable infrastructure-as-code vault for future contact center deployments.
 
-### 3. DevOps Learning Vault
-Maintaining a hands-on learning repository for Linux, Bash scripting, Terraform, GitHub Actions, Docker, and automation exercises focused on interview-level DevOps and real-world operations use cases.
+### 3. Genesys MCP Server
+Read-only MCP server that will allow Codex (instead of traditional Claude) to query Genesys Cloud through official Python SDK.
 
 ---
 
